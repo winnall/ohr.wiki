@@ -1,3 +1,3 @@
-OHR uses Dokuwiki because Dokuwiki is small and runs on embedded machines without much apparent overhead.
+OHR uses [Dokuwiki](https://dokuwiki.org/) because Dokuwiki is small and runs on embedded machines without much apparent overhead.
 
 TODO: write some more...
