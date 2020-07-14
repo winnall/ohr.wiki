@@ -1,6 +1,6 @@
 This is the wiki of the OpenHAB Reporter (winnall/ohr), referred to in the following as "OHR".
 
-OHR is intended to help document an [OpenHAB](https://openhab.org/) installation, which it does in its initial incarnation by paarsing OpenHAB's JSON database and generating a file tree suitable for use in a [Dokuwiki](https://www.dokuwiki.org/dokuwiki). The file tree consists of two categories of files:
+OHR is intended to help document an [OpenHAB](https://openhab.org/) installation, which it does in its initial incarnation by paarsing OpenHAB's JSON database and generating a file tree suitable for use in a [[Dokuwiki|Dokuwiki]]. The file tree consists of two categories of files:
 
 * "auto" files, containing information gleaned from from OpenHAB's JSON database; and
 * various templates, which are intended to be edited by users with their own remarks and observations about their OpenHAB installation.
