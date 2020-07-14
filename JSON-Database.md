@@ -1,0 +1,1 @@
+The JSON database is part of the runtime configuration of an [[OpenHAB|OpenHAB]] 2 installation.
