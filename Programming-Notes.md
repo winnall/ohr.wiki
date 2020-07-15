@@ -44,3 +44,8 @@ I have tried to provide a structure for dealing with some of these issues in OHR
 
 ### SVG
 OHR also generates SVG diagrams suitable for embedding in Dokuwiki to show the relationships of products within a given binding. This required some tinkering with the CSS used by Dokuwiki to provide a consistent UI experience. Please note that currently only the default "Dokuwiki" theme is supported. The SVG diagrams will be displayed by other themes, but their CSS will not be adapted. Relatively late in the development process, I discovered that Dokuwiki uses [LESS](http://lesscss.org/), which is an alternative to SASS. This is not really a problem because the two uses do not overlap. But there is a LESS file included in the distribution that is intended to be added to the Dokuwiki configuration.
+
+### Command Line
+The first iteration of OHR only worked from the command line. Now, there are two alternative ways of starting OHR (command line and JavaFX). They both work by gathering program parameters and passing them into the singleton `Configuration`, from where they are retrieved and processed by the app's back end.
+
+I am not sure whether the command line interface currently works, though a `sh` file is provided which used to...
