@@ -6,3 +6,11 @@ A good question, which – sadly – I cannot answer at the moment.
 
 ### Isn't "OHR" the German for "ear"?
 Indeed it is, which goes someway to explaining the OHR logo.
+
+### What else are you going to implement?
+There are a number of things that need to be finished off first, notably:
+
+* application settings tab
+* implementation of zipped option on the "Run" tab
+
+Then I rather fancy getting the links information in JSONDB that is held in `org.eclipse.smarthome.core.thing.link.ItemThingLink.json` and adding that to the reports. But, no promises...
