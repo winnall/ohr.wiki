@@ -14,3 +14,6 @@ There are a number of things that need to be finished off first, notably:
 * implementation of zipped option on the "Run" tab
 
 Then I rather fancy getting the links information in JSONDB that is held in `org.eclipse.smarthome.core.thing.link.ItemThingLink.json` and adding that to the reports. But, no promises...
+
+### Will OHR really run on iOS?
+I have no idea, but why not? Though I don't really expect anyone will particularly want to do this. The whole notion seems rather clumsy, but you never know...
