@@ -13,11 +13,11 @@ The current version of OHR is aware of the the following platforms:
 
 Platform | Overriding Class | Status
 --- | --- | ---
-MacOS | MacOSHost | implemented
-iOS | IOSHost | stub
-Linux | LinuxHost | stub
-Unix | UnixHost | stub
-Windows | WindowsHost | stub
+MacOS | [MacOSHost](https://github.com/winnall/ohr/blob/master/src/main/java/net/winnall/ohr/host/MacOSHost.java) | implemented
+iOS | [IOSHost](https://github.com/winnall/ohr/blob/master/src/main/java/net/winnall/ohr/host/IOSHost.java) | stub
+Linux | [LinuxHost](https://github.com/winnall/ohr/blob/master/src/main/java/net/winnall/ohr/host/LinuxHost.java) | stub
+Unix | [UnixHost](https://github.com/winnall/ohr/blob/master/src/main/java/net/winnall/ohr/host/UnixHost.java) | stub
+Windows | [WindowsHost](https://github.com/winnall/ohr/blob/master/src/main/java/net/winnall/ohr/host/WindowsHost.java) | stub
 
 `Host` is implemented as a singleton and provides two general purpose methods and several methods for accessing application support files:
 
