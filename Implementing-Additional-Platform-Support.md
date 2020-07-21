@@ -45,7 +45,7 @@ MacOS | `~/Library/Application Support/OpenHAB Reporter/` | `/Library/Applicatio
 Linux | `~/.ohr` | `/etc/ohr` 
 Unix | `~/.ohr` | `/etc/ohr`
 
-Overriding `Host` entails instantiating abstract methods, where necessary, and possibly overriding other methods to achieve an appropriate result as outlined above on the given platform whilst observing relevant platform conventions.
+Overriding `Host` entails instantiating abstract methods, where necessary, and possibly overriding other methods to achieve an appropriate result as outlined above on the given platform whilst observing relevant platform conventions. Looking at `MacOS` may give some insight into the intended semantics.
 
 ## Adapting UI
 My current (but untested) belief is that JavaFX will do the "right thing" for most platforms. Please raise an issue if this is not the case. Fine tuning of the OHR's windows can be carried out by editing the SASS resource files (file type `.scss`) in the `src/main/resources/sass` tree. Some knowledge of SASS is required. Conventions have not yet been established for switching between platforms in the SASS files, but it may not be necessary. Again, please raise an issue if you need to add any platform-specific stuff here.
