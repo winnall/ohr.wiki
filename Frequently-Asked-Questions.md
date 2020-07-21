@@ -1,5 +1,5 @@
 ### What did you do during lockdown, Daddy?
-I wrote this program because I needed something to help me write the user manual for our smart home.
+I wrote this program because I needed something to help me capture the basic data for the user manual of our smart home.
 
 ### Will this program work with OpenHAB 3?
 A good question, which – sadly – I cannot answer at the moment.
