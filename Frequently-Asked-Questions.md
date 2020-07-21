@@ -5,7 +5,7 @@ I wrote this program because I needed something to help me document our smart ho
 A good question, which – sadly – I cannot answer at the moment.
 
 ### Isn't "OHR" the German for "ear"?
-Indeed it is, which goes someway to explaining the OHR logo.
+Indeed it is, which goes someway to explaining the [OHR logo](https://github.com/winnall/ohr/blob/master/src/main/resources/etc/icon/icon.svg), for which thanks and acknowledgement are due to the author, ХЕРАЛДИКА СССС.
 
 ### What else are you going to implement?
 There are a number of things that need to be finished off first, notably:
