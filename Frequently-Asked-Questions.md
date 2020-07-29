@@ -12,9 +12,8 @@ There are a number of things that need to be finished off first, notably:
 
 * application settings tab
 * implementation of zipped option on the "Run" tab
-* showing locations of things on an SVG floor plan
 
-Then I rather fancy getting the links information in JSONDB that is held in `org.eclipse.smarthome.core.thing.link.ItemThingLink.json` and adding that to the reports. But, no promises...
+Then I rather fancy getting the links information in JSONDB that is held in `org.eclipse.smarthome.core.thing.link.ItemThingLink.json` and adding that to the reports. Also, it would be nice to show the locations of things on an SVG floor plan. But, no promises...
 
 ### Will OHR really run on iOS?
 I have no idea, but why not? Though I don't really expect anyone will particularly want to do this. The whole notion seems rather clumsy, but stranger things have happened... The JavaFX currently takes no special account of user gestures.
